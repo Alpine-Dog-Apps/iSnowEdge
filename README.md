@@ -6,4 +6,4 @@ If you have any questions, find a bug, or have a feature request, please contact
 
 Privacy Policy
 
-You can view our privacy policy here: https://github.com/utkinas/iSnowEdgeg/blob/main/PrivacyPolicy.rtf
+You can view our privacy policy here: https://github.com/utkinas/iSnowEdge/blob/main/Privacy_policy.md
