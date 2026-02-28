@@ -158,4 +158,4 @@ We may update this policy from time to time. Material changes will be communicat
 
 If you have questions or requests regarding this Privacy Policy, please contact us:
 
-**Email:** 
+**Email:** iSnowEdge@gmail.com
