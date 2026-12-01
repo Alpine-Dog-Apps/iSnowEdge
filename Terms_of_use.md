@@ -1,6 +1,6 @@
 # Terms of Use for iSnowEdge
 
-**Effective Date:** November 29, 2026
+**Effective Date:** December 1, 2026
 
 These Terms of Use ("Terms") govern your use of the iSnowEdge mobile application (the "App"), provided by Alpine Dog Apps LLC ("we," "our," or "us"). By downloading, installing, or using iSnowEdge, you agree to these Terms. If you do not agree, please do not use the App.
 
@@ -100,7 +100,7 @@ We may suspend or terminate your access to leaderboard or cloud-connected featur
 
 ## 13. Changes to These Terms
 
-We may update these Terms from time to time. Material changes will be notified in-app the next time you open the App after the change. Continuing to use the App after changes take effect means you accept the updated Terms.
+We may update these Terms from time to time. We will update the effective date above whenever that happens; for material changes, we may also notify you in-app in the future, but that feature does not exist yet, so the effective date is the authoritative signal that something changed. Continuing to use the App after changes take effect means you accept the updated Terms.
 
 ---
 

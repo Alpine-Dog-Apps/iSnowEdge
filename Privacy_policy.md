@@ -1,7 +1,7 @@
 # Privacy Policy for iSnowEdge
 
 **Effective Date:** January 15, 2026
-**Last Updated:** November 5, 2026
+**Last Updated:** December 1, 2026
 
 iSnowEdge ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, share, and protect your information when you use the iSnowEdge mobile application (the "App").
 
@@ -77,10 +77,10 @@ We use the following third-party services that may process your information on o
 Firebase processes data on our behalf and is contractually obligated to protect your information and use it only for the services it provides to us. The app does not use Firebase Analytics, Crashlytics, or Performance Monitoring.
 
 **OpenStreetMap (Overpass API):**
-- **Purpose:** Fetches ski area map data (piste and lift locations) for the area around your current GPS position
-- **Data sent:** Your approximate GPS coordinates (latitude and longitude) only — no personal identifiers
+- **Purpose:** Fetches ski area map data (piste and lift locations) for the area around a GPS position
+- **Data sent:** Approximate GPS coordinates (latitude and longitude) only — no personal identifiers
 - **Data received:** Ski piste and lift geometry data from OpenStreetMap
-- **When:** Only during active skiing sessions when GPS is available; results are cached locally to minimize requests
+- **When:** During active skiing sessions when GPS is available, and also when you open a saved run's map (to re-fetch piste/lift data for that location if it isn't already cached). Results are cached locally to minimize requests.
 - **Privacy Policy:** https://wiki.osmfoundation.org/wiki/Privacy_Policy
 
 ### 3.2 Leaderboard Data Sharing
@@ -91,7 +91,7 @@ If you opt into leaderboards, the following information is publicly visible to a
 - Session dates
 - Resort names
 
-You can leave the leaderboard at any time from the Settings page. Leaving stops future score uploads immediately; scores you already submitted remain visible under your display name until you contact us to request their removal (see Section 5.2).
+You can leave the leaderboard at any time from the Settings page. Leaving stops future score uploads immediately and deletes your previously published scores and display name from every resort leaderboard. If this deletion can't complete right away (for example, no internet connection), the app will tell you and let you retry; you can also contact us (see Section 5.2) as a fallback.
 
 ### 3.3 Legal Requirements
 
@@ -138,12 +138,12 @@ While we strive to protect your information, no method of transmission over the 
 ### 5.2 How to Delete Your Data
 - **Individual sessions:** Delete sessions directly from the app's session history (removes the session's summary data and GPS track together)
 - **All local data:** Uninstalling the app removes all locally stored data from your device
-- **Leaderboard data:** Leave the leaderboard from Settings to stop future uploads, or contact us at the email below to request deletion of previously submitted leaderboard entries
+- **Leaderboard data only:** Leave the leaderboard from Settings — this stops future uploads and deletes your previously published scores and display name from every resort leaderboard
+- **Your whole account:** Use "Delete My Account" in Settings to delete your anonymous account along with all of your leaderboard data in one step (local sessions on your device are not affected). The app creates a new anonymous account if you continue using it; your previous leaderboard data is not transferred.
+- **Fallback:** If an in-app deletion can't complete (e.g., no connection) and retrying doesn't resolve it, contact us at the email below and we will delete it manually
 
-### 5.3 Retention After Deletion
-After you delete data or request account deletion:
-- Deleted data is removed from active databases within 30 days
-- Backup copies may be retained for up to 90 days for disaster recovery purposes
+### 5.3 What Happens When You Delete Data
+When you use "Leave Leaderboard" or "Delete My Account," the corresponding leaderboard records are deleted directly from our database (Firebase Cloud Firestore) at the time you take the action — there is no separate waiting period on our end. We do not maintain separate backup copies of leaderboard data beyond what Firebase uses to operate the service.
 
 ---
 
@@ -160,8 +160,8 @@ We do not knowingly collect personal information from children under 13. If you 
 We may update this Privacy Policy from time to time to reflect changes in our practices or for legal, operational, or regulatory reasons.
 
 ### 7.1 Notification of Changes
-- **Material changes:** We will notify you of significant changes through an in-app notification when you next open the app
-- **Minor changes:** We will update the "Last Updated" date at the top of this policy
+- We will update the "Last Updated" date at the top of this policy whenever it changes
+- For material changes, we may also notify you in-app in the future; until that feature exists, the "Last Updated" date is the authoritative signal that something changed, so we encourage reviewing this policy periodically
 
 ### 7.2 Continued Use
 Your continued use of iSnowEdge after any changes to this Privacy Policy constitutes your acceptance of the updated policy. We encourage you to review this policy periodically.
@@ -174,14 +174,14 @@ Your continued use of iSnowEdge after any changes to this Privacy Policy constit
 You have the right to:
 - **Access your data:** View all your session data within the app
 - **Delete your data:** Remove individual sessions from the app, or uninstall the app to delete all local data
-- **Leaderboard control:** Join or leave leaderboards at any time from Settings
+- **Leaderboard control:** Join or leave leaderboards at any time from Settings; leaving deletes your previously published scores and display name
 - **Change display name:** Update your leaderboard display name at any time
-- **Request cloud deletion:** Contact us to request deletion of previously submitted leaderboard data
+- **Delete your account:** Use "Delete My Account" in Settings to delete your anonymous account and all associated leaderboard data; contact us if an in-app deletion can't be completed
 
 ### 8.2 Location Data
 You can control location permissions through your device settings:
 - **iOS Settings → Privacy & Security → Location Services → iSnowEdge**
-- Disabling location services will limit the app's ability to track GPS-based metrics (speed, altitude, route mapping), but the app remains functional for motion-based tracking
+- The app's current run-detection method requires GPS to identify and record a new ski run — without location access, the app cannot identify or record runs, even though some motion-sensor data (acceleration, rotation) remains available. Disabling location services will also limit GPS-based metrics (speed, route mapping) for any runs it can otherwise track.
 
 ### 8.3 Opt-Out
 - **Leaderboards:** Leaderboard participation is entirely optional and opt-in
