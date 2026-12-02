@@ -161,7 +161,7 @@ We may update this Privacy Policy from time to time to reflect changes in our pr
 
 ### 7.1 Notification of Changes
 - We will update the "Last Updated" date at the top of this policy whenever it changes
-- For material changes, we may also notify you in-app in the future; until that feature exists, the "Last Updated" date is the authoritative signal that something changed, so we encourage reviewing this policy periodically
+- The app will also show a one-time in-app notice the next time you open it after a material change to this policy or the Terms of Use, with a link to review what changed
 
 ### 7.2 Continued Use
 Your continued use of iSnowEdge after any changes to this Privacy Policy constitutes your acceptance of the updated policy. We encourage you to review this policy periodically.

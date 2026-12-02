@@ -100,7 +100,7 @@ We may suspend or terminate your access to leaderboard or cloud-connected featur
 
 ## 13. Changes to These Terms
 
-We may update these Terms from time to time. We will update the effective date above whenever that happens; for material changes, we may also notify you in-app in the future, but that feature does not exist yet, so the effective date is the authoritative signal that something changed. Continuing to use the App after changes take effect means you accept the updated Terms.
+We may update these Terms from time to time. We will update the effective date above whenever that happens, and the app will show a one-time in-app notice the next time you open it after a material change to these Terms or the Privacy Policy, with a link to review what changed. Continuing to use the App after changes take effect means you accept the updated Terms.
 
 ---
 
