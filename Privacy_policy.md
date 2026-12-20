@@ -1,7 +1,7 @@
 # Privacy Policy for iSnowEdge
 
 **Effective Date:** January 15, 2026
-**Last Updated:** December 1, 2026
+**Last Updated:** December 20, 2026
 
 iSnowEdge ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, share, and protect your information when you use the iSnowEdge mobile application (the "App").
 

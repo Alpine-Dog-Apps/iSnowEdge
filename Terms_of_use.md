@@ -1,6 +1,6 @@
 # Terms of Use for iSnowEdge
 
-**Effective Date:** December 1, 2026
+**Effective Date:** December 20, 2026
 
 These Terms of Use ("Terms") govern your use of the iSnowEdge mobile application (the "App"), provided by Alpine Dog Apps LLC ("we," "our," or "us"). By downloading, installing, or using iSnowEdge, you agree to these Terms. If you do not agree, please do not use the App.
 
@@ -55,6 +55,7 @@ Skiing and snowboarding are inherently risky activities. iSnowEdge is a recreati
 - GPS, barometric altitude, and motion-sensor readings can be inaccurate, delayed, or unavailable (for example, in poor GPS conditions, tree cover, or cold weather affecting sensors), and statistics shown in the App (including speed, vertical feet, EdgeForce, and piste identification) are estimates, not precise measurements.
 - Do not rely on the App for decisions that affect your physical safety, including trail selection, speed judgment, or navigation.
 - You are solely responsible for skiing or riding within your ability level, following resort rules, and making your own safety decisions.
+- For general on-mountain safety guidance, see [Your Responsibility Code](https://safety.skicalifornia.org) and other resources at safety.skicalifornia.org. iSnowEdge does not author, endorse, or guarantee the accuracy of third-party safety content.
 
 **To the fullest extent permitted by law, Alpine Dog Apps LLC is not liable for any injury, loss, or damage arising from your use of the App while skiing, snowboarding, or engaging in any related activity.**
 
@@ -88,7 +89,11 @@ The App is provided "as is" and "as available," without warranties of any kind, 
 
 ## 11. Limitation of Liability
 
-To the fullest extent permitted by law, Alpine Dog Apps LLC shall not be liable for any indirect, incidental, special, consequential, or punitive damages, or any loss of data, arising from your use of or inability to use the App, even if advised of the possibility of such damages. Our total liability for any claim relating to the App shall not exceed the amount you paid to us for the App (which, as of this writing, is $0).
+To the fullest extent permitted by law, Alpine Dog Apps LLC shall not be liable for any indirect, incidental, special, consequential, or punitive damages, or any loss of data, arising from your use of or inability to use the App, even if advised of the possibility of such damages.
+
+**To the fullest extent permitted by law, this limitation also applies to any direct damages, including but not limited to personal injury, illness, or death, arising from or related to your use of the App — whether or not related to skiing or snowboarding.** See also Section 6 (Safety Disclaimer) for activity-specific risks.
+
+Our total liability for any claim relating to the App shall not exceed the amount you paid to us for the App (which, as of this writing, is $0).
 
 ---
 
